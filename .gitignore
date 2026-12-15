@@ -1,0 +1,18 @@
+# Ambiente Virtual
+.venv/
+
+# Variaaveis de ambiente e segredos
+.env
+
+# Cache do python
+
+__pycache__/
+*.py[cod]
+
+# Cache de ferramentas de build
+.pytest_cache/
+.ruff_cache/
+
+#IDES
+.vscode/
+.idea/
